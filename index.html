@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ejaba Tech — تطوير ونشر تطبيقات الموبايل على App Store و Google Play</title>
+  <meta
+    name="description"
+    content="بورتفوليو Ejaba Tech لعرض التطبيقات المنشورة على Apple App Store وGoogle Play، مع خدمات تطوير ونشر التطبيقات وحسابات الشركات."
+  />
+  <meta property="og:title" content="Ejaba Tech — Mobile App Portfolio" />
+  <meta
+    property="og:description"
+    content="استعرض تطبيقاتنا المنشورة على App Store وGoogle Play واطلب تنفيذ أو رفع تطبيقك باحترافية."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://alimohamedgad.github.io/ejaba-tech/assets/logo.png" />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="apple-touch-icon" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('shadow_theme');
+        if (savedTheme === 'light' || savedTheme === 'dark') {
+          document.documentElement.setAttribute('data-theme', savedTheme);
+        }
+        var savedLang = localStorage.getItem('shadow_lang');
+        if (savedLang === 'en' || savedLang === 'ar') {
+          document.documentElement.setAttribute('lang', savedLang);
+          document.documentElement.setAttribute('dir', savedLang === 'ar' ? 'rtl' : 'ltr');
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+    <div class="glow glow-3"></div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Ejaba Tech">
+        <span class="brand-mark-logo" aria-hidden="true">
+          <img src="assets/logo.png" alt="Ejaba Tech" />
+        </span>
+        <span class="brand-text">Ejaba Tech</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#apps" data-i18n="navApps">أعمالنا</a>
+        <a href="#services" data-i18n="navServices">خدماتنا</a>
+        <a href="#testimonials" data-i18n="navTestimonials">آراء العملاء</a>
+        <a href="#faq" data-i18n="navFaq">الأسئلة الشائعة</a>
+        <a href="#contact" data-i18n="navContact">تواصل معنا</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn lang-btn" id="lang-toggle" aria-label="Switch language">
+          <span id="lang-toggle-label">EN</span>
+        </button>
+
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle theme">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <a
+          href="https://wa.me/201140342525"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary btn-sm nav-cta"
+          data-i18n="navCta"
+        >
+          ابدأ مشروعك
+        </a>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Toggle menu"
+        >
+          <svg class="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+          <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="#apps" class="mobile-link" data-i18n="navApps">أعمالنا</a>
+        <a href="#services" class="mobile-link" data-i18n="navServices">خدماتنا</a>
+        <a href="#testimonials" class="mobile-link" data-i18n="navTestimonials">آراء العملاء</a>
+        <a href="#faq" class="mobile-link" data-i18n="navFaq">الأسئلة الشائعة</a>
+        <a href="#contact" class="mobile-link" data-i18n="navContact">تواصل معنا</a>
+        <a
+          href="https://wa.me/201140342525"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-whatsapp mobile-cta"
+          data-i18n="heroWhatsapp"
+        >
+          تواصل معنا واتساب
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="heroBadge">متاح لاستقبال مشاريع جديدة</span>
+          </div>
+
+          <h1 class="hero-title" data-i18n="heroTitle">
+            نحوّل فكرتك إلى تطبيق <span class="gradient-text">منشور وناجح</span> على App Store وGoogle Play
+          </h1>
+
+          <p class="hero-subtitle" data-i18n="heroSubtitle">
+            في <strong>Ejaba Tech</strong> نساعد الشركات ورواد الأعمال في تطوير، تجهيز، ورفع تطبيقات iOS وAndroid باحترافية عالية مع متابعة دقيقة لمتطلبات المراجعة حتى الإطلاق الرسمي.
+          </p>
+
+          <div class="hero-ctas">
+            <a
+              href="https://wa.me/201140342525"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-whatsapp btn-lg"
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm5.8 14.12c-.24.68-1.41 1.3-1.94 1.38-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.37-.14-.2-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1.01-2.41.27-.29.58-.36.77-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.2-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.35 1.46.29.14.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.66-.14.27.1 1.7.8 1.99.95.29.14.48.22.55.34.07.12.07.7-.17 1.38Z"/>
+              </svg>
+              <span data-i18n="heroWhatsapp">تواصل معنا واتساب</span>
+            </a>
+            <a href="#apps" class="btn btn-secondary btn-lg" data-i18n="heroBrowse">
+              تصفح أعمالنا
+            </a>
+          </div>
+
+          <div class="stats-strip" id="stats-strip">
+            <div class="stat-item">
+              <strong class="stat-value" id="stat-apps">41</strong>
+              <span class="stat-label" data-i18n="statAppsLabel">تطبيق على App Store</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <strong class="stat-value" id="stat-genres">11</strong>
+              <span class="stat-label" data-i18n="statGenresLabel">مجال وتخصص متنوع</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <strong class="stat-value">iOS &amp; Android</strong>
+              <span class="stat-label" data-i18n="statPlatformsLabel">تطوير ورفع متكامل</span>
+            </div>
+          </div>
+
+          <div class="store-links-row">
+            <a
+              href="https://apps.apple.com/eg/developer/shadow-agency/id1789907104"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="store-chip"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.09-.52 2.72-1.3Z"/>
+              </svg>
+              <span>App Store: <strong>Shadow Agency</strong></span>
+            </a>
+
+            <a
+              href="https://play.google.com/store/apps/developer?id=EJaba+Tech"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="store-chip"
+            >
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92Zm10.89 10.893 2.302 2.302-10.937 6.333 8.635-8.635Zm3.199-3.198 2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491ZM5.864 2.658 16.8 8.99l-2.302 2.302-8.634-8.634Z"/>
+              </svg>
+              <span>Google Play: <strong>Ejaba Tech</strong></span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Featured apps showcase">
+          <div class="bento-showcase" id="hero-featured-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Apps Showcase -->
+    <section class="section apps-section" id="apps">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="appsEyebrow">سابقة أعمالنا المباشرة</span>
+          <h2 class="section-title" data-i18n="appsTitle">تطبيقات منشورة وشغّالة على المتاجر</h2>
+          <p class="section-subtitle" data-i18n="appsSubtitle">
+            تصفح قائمة التطبيقات المرتبطة بحساب المطور على App Store، واستكشف التفاصيل ولقطات الشاشة وروابط المتاجر.
+          </p>
+        </div>
+
+        <div class="toolbar">
+          <div class="search-box">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+            <input
+              type="search"
+              id="app-search"
+              autocomplete="off"
+              data-i18n-placeholder="searchPlaceholder"
+              placeholder="ابحث باسم التطبيق، المجال، أو الوصف..."
+              aria-label="Search apps"
+            />
+          </div>
+
+          <div class="sort-box">
+            <label for="app-sort" class="sr-only" data-i18n="sortLabel">الترتيب</label>
+            <select id="app-sort" aria-label="Sort apps">
+              <option value="newest" data-i18n="sortNewest">الأحدث نشراً</option>
+              <option value="rating" data-i18n="sortRating">الأعلى تقييماً</option>
+              <option value="name" data-i18n="sortName">الاسم أ - ي</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="filter-pills" id="filter-pills" role="tablist" aria-label="Filter apps by category"></div>
+
+        <div class="results-meta">
+          <span id="results-count"></span>
+          <button type="button" class="reset-filter-btn" id="reset-filters" hidden data-i18n="resetFilters">
+            إعادة ضبط البحث
+          </button>
+        </div>
+
+        <div class="apps-grid" id="apps-grid"></div>
+
+        <div class="empty-state" id="empty-state" hidden>
+          <p data-i18n="emptyStateText">لم يتم العثور على تطبيقات مطابقة لبحثك.</p>
+          <button type="button" class="btn btn-secondary" id="empty-reset-btn" data-i18n="resetFilters">
+            إعادة ضبط البحث
+          </button>
+        </div>
+
+        <div class="show-more-wrap" id="show-more-wrap" hidden>
+          <button type="button" class="btn btn-secondary btn-lg" id="show-more-btn"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="servicesEyebrow">ماذا نقدم؟</span>
+          <h2 class="section-title" data-i18n="servicesTitle">حلول متكاملة من الفكرة إلى المتجر</h2>
+          <p class="section-subtitle" data-i18n="servicesSubtitle">
+            سواء كنت تبدأ تطبيقك الأول أو تبحث عن فريق موثوق لرفع تطبيقاتك وتحديثها، نوفر لك كل ما تحتاجه.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon service-icon-blue" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="6" y="2" width="12" height="20" rx="3"></rect>
+                <path d="M12 18h.01"></path>
+              </svg>
+            </div>
+            <h3 data-i18n="srv1Title">تطوير تطبيقات الموبايل</h3>
+            <p data-i18n="srv1Desc">تصميم وتنفيذ تطبيقات احترافية لنظامي iOS وAndroid بواجهات سريعة وتجربة مستخدم سلسة تناسب مشروعك.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon service-icon-indigo" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 16V4"></path>
+                <path d="m7 9 5-5 5 5"></path>
+                <path d="M20 16.5A3.5 3.5 0 0 1 16.5 20h-9A3.5 3.5 0 0 1 4 16.5"></path>
+              </svg>
+            </div>
+            <h3 data-i18n="srv2Title">الرفع على App Store وGoogle Play</h3>
+            <p data-i18n="srv2Desc">تجهيز ملفات البناء، الصور، الوصف، وسياسات الخصوصية ومتابعة المراجعة حتى قبول التطبيق ونشره رسمياً.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon service-icon-emerald" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"></path>
+                <path d="m9 12 2 2 4-4"></path>
+              </svg>
+            </div>
+            <h3 data-i18n="srv3Title">حسابات مطورين شركات والتوافق</h3>
+            <p data-i18n="srv3Desc">توفير حلول حسابات شركات موثوقة ومراجعة التوافق مع سياسات أبل وجوجل لتقليل احتمالية الرفض أو التعليق.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon service-icon-amber" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path>
+                <path d="M3 3v5h5"></path>
+                <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"></path>
+                <path d="M16 16h5v5"></path>
+              </svg>
+            </div>
+            <h3 data-i18n="srv4Title">صيانة وتحديثات مستمرة</h3>
+            <p data-i18n="srv4Desc">دعم فني بعد الإطلاق، رفع الإصدارات الجديدة، وحل ملاحظات الأنظمة الحديثة على iOS وAndroid باستمرار.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials-section" id="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="testiEyebrow">شهادات نعتز بها</span>
+          <h2 class="section-title" data-i18n="testiTitle">آراء عملائنا وشركاء النجاح</h2>
+          <p class="section-subtitle" data-i18n="testiSubtitle">
+            ثقة عملائنا في مصر وليبيا والخليج هي أكبر دليل على جودة الشغل والالتزام في المواعيد.
+          </p>
+        </div>
+
+        <div class="testimonials-grid" id="testimonials-grid"></div>
+
+        <div class="testimonial-cta-wrap">
+          <a id="share-review-btn" href="https://wa.me/201140342525" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+            <span data-i18n="shareReviewCta">اشتغلت معانا قبل كده؟ شاركنا تقييمك</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq-section" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="faqEyebrow">أسئلة متكررة</span>
+          <h2 class="section-title" data-i18n="faqTitle">إجابات سريعة قبل ما تبدأ</h2>
+          <p class="section-subtitle" data-i18n="faqSubtitle">
+            أكثر الأسئلة اللي بتوصلنا من العملاء بخصوص رفع التطبيقات ومراجعتها على المتاجر.
+          </p>
+        </div>
+
+        <div class="faq-list" id="faq-list"></div>
+      </div>
+    </section>
+
+    <!-- Final CTA + Quick Quote Builder -->
+    <section class="section cta-section" id="contact">
+      <div class="container">
+        <div class="cta-card">
+          <div class="cta-content">
+            <span class="section-eyebrow" data-i18n="ctaEyebrow">جاهز تبدأ؟</span>
+            <h2 class="cta-title" data-i18n="ctaTitle">جهّز طلبك في ثواني وابعته على واتساب</h2>
+            <p class="cta-subtitle" data-i18n="ctaSubtitle">
+              اختار نوع الخدمة والمنصة، وهتفتحلك رسالة منظمة جاهزة على واتساب عشان نرد عليك فوراً بالتكلفة والمدة.
+            </p>
+
+            <div class="quote-builder" id="quote-builder">
+              <div class="quote-group">
+                <span class="quote-label" data-i18n="quoteServiceLabel">نوع الخدمة</span>
+                <div class="quote-chips" id="quote-service-chips" role="group" aria-label="Service type">
+                  <button type="button" class="quote-chip active" data-service="publish" data-i18n="quoteSrvPublish">رفع تطبيق جاهز</button>
+                  <button type="button" class="quote-chip" data-service="develop" data-i18n="quoteSrvDevelop">تطوير تطبيق جديد</button>
+                  <button type="button" class="quote-chip" data-service="account" data-i18n="quoteSrvAccount">حساب شركة</button>
+                </div>
+              </div>
+
+              <div class="quote-group">
+                <span class="quote-label" data-i18n="quotePlatformLabel">المنصة المطلوبة</span>
+                <div class="quote-chips" id="quote-platform-chips" role="group" aria-label="Target platform">
+                  <button type="button" class="quote-chip active" data-platform="both" data-i18n="quotePlatBoth">App Store و Google Play</button>
+                  <button type="button" class="quote-chip" data-platform="ios" data-i18n="quotePlatIos">App Store فقط</button>
+                  <button type="button" class="quote-chip" data-platform="android" data-i18n="quotePlatAndroid">Google Play فقط</button>
+                </div>
+              </div>
+
+              <div class="quote-group">
+                <label for="quote-app-name" class="quote-label" data-i18n="quoteNoteLabel">اسم التطبيق أو نبذة سريعة (اختياري)</label>
+                <input
+                  type="text"
+                  id="quote-app-name"
+                  class="quote-input"
+                  autocomplete="off"
+                  data-i18n-placeholder="quoteNotePlaceholder"
+                  placeholder="مثال: تطبيق متجر ملابس جاهز بـ Flutter"
+                />
+              </div>
+
+              <div class="cta-actions">
+                <a
+                  id="quote-submit-btn"
+                  href="https://wa.me/201140342525"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-whatsapp btn-lg"
+                >
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm5.8 14.12c-.24.68-1.41 1.3-1.94 1.38-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.37-.14-.2-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1.01-2.41.27-.29.58-.36.77-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.2-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.35 1.46.29.14.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.66-.14.27.1 1.7.8 1.99.95.29.14.48.22.55.34.07.12.07.7-.17 1.38Z"/>
+                  </svg>
+                  <span data-i18n="ctaButton">إرسال الطلب عبر واتساب</span>
+                </a>
+                <span class="cta-phone" dir="ltr">+20 114 034 2525</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="cta-stores">
+            <a
+              href="https://apps.apple.com/eg/developer/shadow-agency/id1789907104"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="cta-store-card"
+            >
+              <span class="cta-store-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.09-.52 2.72-1.3Z"/>
+                </svg>
+              </span>
+              <div>
+                <small>Apple App Store</small>
+                <strong>Shadow Agency</strong>
+              </div>
+            </a>
+
+            <a
+              href="https://play.google.com/store/apps/developer?id=EJaba+Tech"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="cta-store-card"
+            >
+              <span class="cta-store-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92Zm10.89 10.893 2.302 2.302-10.937 6.333 8.635-8.635Zm3.199-3.198 2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491ZM5.864 2.658 16.8 8.99l-2.302 2.302-8.634-8.634Z"/>
+                </svg>
+              </span>
+              <div>
+                <small>Google Play</small>
+                <strong>Ejaba Tech</strong>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-wrap">
+        <span class="brand-mark-logo brand-mark-logo-sm" aria-hidden="true">
+          <img src="assets/logo.png" alt="Ejaba Tech" />
+        </span>
+        <div class="footer-brand">
+          <strong>Ejaba Tech</strong>
+          <span data-i18n="footerTagline">تطوير ونشر تطبيقات iOS وAndroid باحترافية</span>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="https://apps.apple.com/eg/developer/shadow-agency/id1789907104" target="_blank" rel="noopener noreferrer">App Store</a>
+        <a href="https://play.google.com/store/apps/developer?id=EJaba+Tech" target="_blank" rel="noopener noreferrer">Google Play</a>
+        <a href="https://wa.me/201140342525" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </div>
+      <div class="footer-copy" id="footer-copy">© 2026 Ejaba Tech</div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    href="https://wa.me/201140342525"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="fab-whatsapp"
+    aria-label="Contact on WhatsApp"
+  >
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm5.8 14.12c-.24.68-1.41 1.3-1.94 1.38-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.37-.14-.2-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1.01-2.41.27-.29.58-.36.77-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.2-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.35 1.46.29.14.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.66-.14.27.1 1.7.8 1.99.95.29.14.48.22.55.34.07.12.07.7-.17 1.38Z"/>
+    </svg>
+  </a>
+
+  <!-- App Detail Modal -->
+  <div class="modal-backdrop" id="app-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-panel" id="modal-panel">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <path d="M18 6 6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Scripts loaded synchronously so file:// works cleanly without CORS errors -->
+  <script src="data/apps.js"></script>
+  <script src="data/testimonials.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

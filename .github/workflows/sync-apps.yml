@@ -1,0 +1,36 @@
+name: Sync App Store Portfolio
+
+on:
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Sync apps from Apple iTunes Lookup API
+        run: node scripts/sync-apps.mjs
+
+      - name: Commit and push updated data/apps.js
+        run: |
+          if git diff --quiet data/apps.js; then
+            echo "No changes to data/apps.js"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/apps.js
+          git commit -m "chore: auto-sync App Store apps"
+          git push
