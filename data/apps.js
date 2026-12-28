@@ -10,17 +10,39 @@ window.SHADOW_APPS_META = {
   "appStoreUrl": "https://apps.apple.com/eg/developer/shadow-agency/id1789907104",
   "googlePlayUrl": "https://play.google.com/store/apps/developer?id=EJaba+Tech",
   "whatsappNumber": "201140342525",
-  "syncedAt": "2026-12-26",
-  "count": 41
+  "syncedAt": "2026-12-28",
+  "count": 43
 };
 
 window.SHADOW_APPS = [
+  {
+    "id": "6843513693",
+    "name": "Omega eSIM: Travel Data",
+    "bundleId": "com.ddd.omega.app",
+    "genre": "Travel",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dd/a4/65/dda465f0-ced5-0f5d-a8e6-f5381bd395d5/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/54/af/89/54af8946-17ec-2873-9aee-31bdb531bd80/en_01_welcome.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/14/28/bd/1428bde8-c6bd-bf13-22bf-cd3cbad207fd/en_02_home.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6c/62/e4/6c62e41d-15f7-32ef-17d8-eeaff71ce114/en_03_turkey.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/69/d0/3869d00f-072c-ba3e-7d03-6c31019b9a7e/en_04_unl.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/09/02/a9/0902a932-9935-740a-ba7a-e4e7db51f15c/en_05_europe.png/320x480bb.jpg"
+    ],
+    "description": "Omega eSIM gives you mobile data abroad without hunting for a SIM shop at the airport. Pick your destination, choose a plan, pay, and your eSIM arrives in the app and by email within a minute.\n\nWHY TRAVELLERS USE OMEGA eSIM\n• Plans for more than 190 countries, plus regional plans for Europe, the GCC, Asia and more, and global plans for trips across many countries.\n• Prices in Kuwaiti dinar, or shown in other Gulf currencies or US dollars.\n• Pay with KNET, Visa or Mastercard. Payments are processed securely by MyFatoorah.\n• Your days start counting when the eSIM first connects at your destination, not on the day you buy it. Install it at home before you fly.\n• Keep your own SIM for calls and WhatsApp while the eSIM handles your data.\n• Hotspot allowed on most plans.\n\nCHOOSE THE PLAN THAT FITS YOUR TRIP\n• Regular plans with a set amount of data.\n• Unlimited plans: full speed up to a daily amount, then slower speed until the next day. Pick your days and your speed.\n• Plans with calls and SMS in selected countries.\n• Regional and global plans when one trip covers several countries.\n\nEVERYTHING IN ONE PLACE\n• See how much data you have left and how many days remain.\n• Top up the same eSIM when you run low, on plans that support it.\n• Install with one tap on supported phones, or scan the QR code.\n• Your order history and receipts in the app.\n• Check in seconds whether your phone supports eSIM.\n\nHOW IT WORKS\n1. Search your destination.\n2. Pick a plan and pay.\n3. Install the eSIM over WiFi before you travel.\n4. Switch it on when you land and you are online.\n\nYour phone must support eSIM and must not be locked to one network.\n\nNeed help? Email support@omegaesim.com or visit omegaesim.com.",
+    "releaseDate": "2026-12-28",
+    "version": "1.4.0",
+    "rating": 0,
+    "ratingCount": 0,
+    "appStoreUrl": "https://apps.apple.com/app/id6843513693",
+    "googlePlayUrl": "",
+    "featured": false
+  },
   {
     "id": "6849609341",
     "name": "Ziyo - متجرك بقى كارت",
     "bundleId": "com.ziyocard.ziyo",
     "genre": "Shopping",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/54/5b/05545bbf-9e43-da4f-1d42-f018c4005eb4/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/a1/70/0ba1705c-acc3-eea8-3fbe-4ecd67a06a90/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
     "screenshots": [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ae/f9/10/aef91072-81e2-226b-6041-d63648507705/05-links.png/320x480bb.jpg",
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2d/4e/30/2d4e304f-6b2e-093d-b72e-1e752cb2ee5d/06-profile.png/320x480bb.jpg",
@@ -31,7 +53,7 @@ window.SHADOW_APPS = [
     ],
     "description": "Ziyo — متجرك بقى كارت\n\nZiyo هو التطبيق اللي بيشغّل كروت Ziyo الذكية (NFC + QR). الزبون يقرّب موبايله من الكارت أو يصوّر الـ QR، يفتحله متجرك على طول: منتجاتك بالصور والأسعار، طرق الدفع، العنوان والمواعيد، ويطلب منك برسالة مباشرة بضغطة واحدة. ومن التطبيق إنت بتدير كل حاجة.\n\nمميزات التطبيق:\n- متجر كامل من موبايلك: ضيف منتج أو خدمة في ثواني، أو ارفع صور كتير مرة واحدة وكل صورة تبقى منتج. الاسم والسعر والوصف اختياري.\n- أقسام وعروض: سعر قبل وبعد الخصم، شارة «عرض»، وحالة «متاح / خلص».\n- ألوان المنتج وكمية كل لون، والكمية بتنقص تلقائيًا مع كل طلب.\n- إشعارات فورية بالطلبات، ومتابعة حالتها: جديد، اتسلّم، اتلغى.\n- إدارة تقييمات صفحة متجرك مع اختيار التقييمات اللي تظهر بعد مراجعتك.\n- 4 أشكال للمتجر: منيو، معرض، كتالوج، خدمات.\n- رابط مخصص لمتجرك باسم محلك.\n- بروفايل شخصي: صورة وغلاف ونبذة وروابط حساباتك في مكان واحد.\n- عرض بيانات الدفع اللي بتختارها (التحويل الفوري، المحافظ الإلكترونية، أو التحويل البنكي) بزرار نسخ.\n- إحصائيات: عدد فتحات الكارت، حفظ رقمك، الاتصالات، والضغط على الروابط.\n- عدّة تسويق جاهزة: بوستر وستاند وستوري وستيكر بالـ QR الخاص بك.\n- ربط أكواد تتبع الإعلانات بصفحة متجرك على الويب.\n- ربط الكارت بلمسة NFC، وإدارة أكتر من كارت على نفس الحساب.\n- واجهة بالعربي المصري والعربي السعودي والإنجليزي، ووضع فاتح وغامق.\n\nالتطبيق مجاني تمامًا لأصحاب كروت Ziyo الذكية.",
     "releaseDate": "2026-12-26",
-    "version": "1.0",
+    "version": "1.0.1",
     "rating": 0,
     "ratingCount": 0,
     "appStoreUrl": "https://apps.apple.com/app/id6849609341",
@@ -43,7 +65,7 @@ window.SHADOW_APPS = [
     "name": ".على خطى الحبيب",
     "bundleId": "com.webosolutions.khatwa",
     "genre": "Education",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/69/a4/e669a4c1-9790-44ef-bb6e-17c7112c36b7/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/e3/17/74e3175d-f7d1-d404-8954-0fe70e604bbc/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
     "screenshots": [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/75/b9/2a/75b92a52-be09-e843-0cc8-d25e82a1f2c7/07-reader.png/320x480bb.jpg",
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fe/57/b1/fe57b195-0c89-71bc-e928-6d27a87d8f98/06-index.png/320x480bb.jpg",
@@ -54,7 +76,7 @@ window.SHADOW_APPS = [
     ],
     "description": "على خطى الحبيب — دليلك لتعلم أسرار الذكر والدعاء\n\n«دليلك التطبيقي للعيش على هَدْيِ النبوة في العصر الحديث»\n\nمرجع شامل وموثّق من الكتاب والسنة للذكر والدعاء وفضائل سور القرآن الكريم، يضم أكثر من 1000 حديث في 672 صفحة، جمع وترتيب: مروة محمد علي عبد الغني، وقدّم له وراجعه فضيلة الدكتور علي شعبان علي أحمد أبو طه (عضو هيئة التدريس بجامعة الأزهر الشريف) — إصدار دار ابن كثير للنشر والتوزيع.\n\nهدف الكتاب:\nيهدف الكتاب إلى ترسيخ معاني الاقتداء برسول الله (صلى الله عليه وسلم) من خلال إبراز عبادة الذكر والدعاء، وبيان فضائل سور القرآن الكريم، وربط القارئ بالجانب الإيماني والعملي في حياته اليومية. هو ليس دليلًا لتعلم أسرار الذكر والدعاء فحسب، بل رحلة إيمانية نسير فيها على خطى الحبيب (صلى الله عليه وسلم)، تنقل السنة النبوية من معلومات نظرية إلى منهج حياة يرافقك في كل لحظة.\n\nمحتويات الكتاب:\n- كتاب الذكر: الأحاديث التي تحث على الذكر، والأذكار في الأحوال المختلفة: الاستيقاظ والنوم، الصلاة، الصباح والمساء، الطعام والشراب، السفر، الحج والعمرة، وغيرها.\n- كتاب الدعاء: آداب الدعاء على هدي النبي (صلى الله عليه وسلم)، أوقات الاستجابة، أدعية القرآن الكريم وأدعية الأنبياء، والأدعية المأثورة عن النبي (صلى الله عليه وسلم).\n- فضائل سور القرآن الكريم: الأحاديث الواردة في فضائل السور من الفاتحة إلى الناس.\n- التوبة والاستغفار والصلاة على النبي (صلى الله عليه وسلم).\n\nمميزات التطبيق:\n- تنقّل سهل بين الأقسام والكتب والأبواب (26 كتابًا و282 بابًا).\n- بحث سريع في عناوين الكتب والأبواب.\n- قراءة مريحة بصفحات الكتاب الأصلية مع التكبير.\n- تحميل الكتاب على جهازك والقراءة في أي وقت حتى بدون إنترنت.\n- حفظ الصفحات والرجوع لها بسرعة، ومتابعة القراءة من حيث توقفت.\n- حفظ ومزامنة المحفوظات وتقدم القراءة عبر حسابك.\n- المقدمة متاحة للقراءة مباشرة.\n\nلماذا سيصبح هذا الكتاب رفيقك اليومي؟\nصُمم خصيصًا ليُعيدك إلى سكينة النبوة، وتعيش بحق «على خطى الحبيب (صلى الله عليه وسلم)» من خلال: المحبة ← الاتباع ← الذكر والعمل.",
     "releaseDate": "2026-12-24",
-    "version": "1.0",
+    "version": "1.0.1",
     "rating": 0,
     "ratingCount": 0,
     "appStoreUrl": "https://apps.apple.com/app/id6849610181",
@@ -134,7 +156,7 @@ window.SHADOW_APPS = [
     "name": "Seada",
     "bundleId": "com.seada.app",
     "genre": "Shopping",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fa/39/fb/fa39fbfb-fad0-6688-ef69-b2829f6dd9c0/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/70/fc/2270fc84-b899-660a-acf8-3455921ae8e7/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
     "screenshots": [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/29/f2/4e29f244-d363-2607-7ceb-1eb39ea92468/SS_1-7.jpeg/320x480bb.jpg",
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e0/ae/c8/e0aec854-5a41-5b4b-733d-aafe3688e8af/SS_2-7.jpeg/320x480bb.jpg",
@@ -145,7 +167,7 @@ window.SHADOW_APPS = [
     ],
     "description": "عن  |  صيدة   | منصة الصيد الأولى\nصيدة هي منصة متخصصة في عالم الصيد، تجمع بين شراء وبيع معدات الصيد، وحجز الرحلات، والمزادات، ومجتمع الصيادين في مكان واحد.",
     "releaseDate": "2026-12-01",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "rating": 5,
     "ratingCount": 1,
     "appStoreUrl": "https://apps.apple.com/app/id6840430781",
@@ -240,6 +262,27 @@ window.SHADOW_APPS = [
     "rating": 0,
     "ratingCount": 0,
     "appStoreUrl": "https://apps.apple.com/app/id6820694459",
+    "googlePlayUrl": "",
+    "featured": false
+  },
+  {
+    "id": "6816822608",
+    "name": "qaren all",
+    "bundleId": "com.example.qaren",
+    "genre": "Shopping",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/42/0d/9a420d68-5781-4a0d-f708-07228bdc3e60/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/85/df/3e/85df3e47-7df7-10f6-88d8-28b09d6c5b70/WhatsApp_Image_2026-09-28_at_7.41.50_AM_cropped.jpeg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/57/b1/6757b158-cabe-af70-8ff9-f9fbb451b89f/WhatsApp_Image_2026-09-28_at_7.41.40_AM_cropped.jpeg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/15/3e/0f/153e0f62-4ade-b9b0-8405-b0c5d1f718d6/WhatsApp_Image_2026-09-28_at_7.41.30_AM_cropped.jpeg/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/7f/cb/f57fcb30-38a4-fd3f-c871-2771442d5da2/WhatsApp_Image_2026-09-28_at_7.42.09_AM_cropped.jpeg/320x480bb.jpg"
+    ],
+    "description": "4.  قارن هو بوابتك الذكية لمقارنة الخدمات واختيار العرض الأنسب لك بسهولة.\nيساعدك التطبيق على استعراض ومقارنة أسعار مقدمي الخدمات في مكان واحد، لتتخذ قرارك بثقة وتوفر الوقت والمال.\nمع قارن يمكنك:\n* مقارنة عروض وأسعار الرحلات حسب نقطة الانطلاق والوجهة.\n* البحث عن الطعام وإضافة المنتجات إلى السلة ومقارنة الأسعار وخيارات التوصيل.\n* استعراض عروض تأجير السيارات ومقارنة الخيارات المتاحة.\n* معرفة السعر والمدة والمسافة المتوقعة قبل الحجز.\n* الاستفادة من رأي قارن الذكي لمساعدتك في اختيار العرض الأفضل قيمة.\n* إتمام الطلب أو الحجز ومتابعة حالته من قسم «طلباتي».\n* إدارة رصيدك ومعاملاتك من خلال المحفظة.\n* استقبال الإشعارات الخاصة بتحديثات الطلبات والحجوزات.\n* استخدام التطبيق بالعربية أو الإنجليزية مع دعم الوضع الليلي.\nأنشئ حسابك أو تصفح كزائر، وحدد موقعك لتظهر لك الخيارات المناسبة. يجمع قارن خدماتك اليومية في تجربة واحدة بسيطة وسريعة، بدايةً من المقارنة وحتى إتمام الحجز.",
+    "releaseDate": "2026-10-19",
+    "version": "18",
+    "rating": 0,
+    "ratingCount": 0,
+    "appStoreUrl": "https://apps.apple.com/app/id6816822608",
     "googlePlayUrl": "",
     "featured": false
   },
